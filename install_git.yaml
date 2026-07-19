@@ -1,0 +1,10 @@
+- name: Install Git
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Install Git package
+      apt:
+        name: git
+        state: present
+        update_cache: yes
+
